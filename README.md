@@ -41,13 +41,6 @@ Outputs (in `output/`, never submit): database, report.json, rejected_rows.csv, 
 - Lab text values are not stored (they may identify people).
 - Age is calculated before shifting, so leap days cannot change the answer.
 
-## Judge questions
-- **Why HMAC, not plain SHA?** Without the key, nobody can hash guessed IDs to match them.
-- **Why is it not anonymous?** Rare combinations of facts can still identify someone.
-- **Why refuse a count of 40?** It differed from an earlier answer by 1-9 patients.
-- **Why the stress test?** Sensitivity analysis: it shows which rules the answer depends on.
-- **Add a filter live?** One `if` in `cohort`, one parameter in `api.py`, one field in `Ask.jsx`.
-
 ## Status
 Done: pipeline, research query, privacy, guard, bad-input tests, dashboard, upload, date shift.
 To do: run on the real data, verify the answer, record the demo, finish the AI log.
