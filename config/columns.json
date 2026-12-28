@@ -1,0 +1,6 @@
+{
+  "patients": {"Id": "Id", "BIRTHDATE": "BIRTHDATE", "FIRST": "FIRST", "LAST": "LAST", "ADDRESS": "ADDRESS", "SSN": "SSN", "DRIVERS": "DRIVERS", "PASSPORT": "PASSPORT"},
+  "conditions": {"START": "START", "STOP": "STOP", "PATIENT": "PATIENT", "CODE": "CODE"},
+  "medications": {"START": "START", "STOP": "STOP", "PATIENT": "PATIENT", "DESCRIPTION": "DESCRIPTION"},
+  "observations": {"DATE": "DATE", "PATIENT": "PATIENT", "CODE": "CODE", "VALUE": "VALUE", "UNITS": "UNITS"}
+}
